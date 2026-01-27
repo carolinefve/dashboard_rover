@@ -1,0 +1,123 @@
+{
+  "openmct": {
+    "928ddf60-748a-41e7-8491-6e82dd8dde7d": {
+      "identifier": {
+        "key": "928ddf60-748a-41e7-8491-6e82dd8dde7d",
+        "namespace": ""
+      },
+      "name": "Dashboard",
+      "type": "flexible-layout",
+      "configuration": {
+        "containers": [
+          {
+            "id": "796900aa-4daa-47d5-b824-186c96958c9b",
+            "frames": [
+              {
+                "id": "029eeccd-86eb-46e0-be67-2fdbb85183f3",
+                "domainObjectIdentifier": {
+                  "key": "7fd82c19-c2c5-4552-a9e5-d546896118ca",
+                  "namespace": ""
+                },
+                "size": 33,
+                "noFrame": false
+              },
+              {
+                "id": "e55b6b40-4f73-479f-9d88-a97567a392bd",
+                "domainObjectIdentifier": {
+                  "key": "ebfb7cf8-c96d-43cf-a0f3-d62e7cefb865",
+                  "namespace": ""
+                },
+                "size": 67,
+                "noFrame": false
+              }
+            ],
+            "size": 21
+          },
+          {
+            "id": "a0901f82-b19e-4975-88a4-12858eb7f1f9",
+            "frames": [
+              {
+                "id": "3413e31e-4c4c-4096-8ae7-e4cf8c75dbca",
+                "domainObjectIdentifier": {
+                  "key": "42ec2367-0be8-4c1b-b456-052f49e6f934",
+                  "namespace": ""
+                },
+                "size": 100,
+                "noFrame": false
+              }
+            ],
+            "size": 79
+          }
+        ],
+        "rowsLayout": false
+      },
+      "composition": [
+        { "key": "42ec2367-0be8-4c1b-b456-052f49e6f934", "namespace": "" },
+        { "key": "7fd82c19-c2c5-4552-a9e5-d546896118ca", "namespace": "" },
+        { "key": "ebfb7cf8-c96d-43cf-a0f3-d62e7cefb865", "namespace": "" }
+      ],
+      "modified": 1769387962800,
+      "location": "mine",
+      "created": 1769383007018,
+      "persisted": 1769387962800,
+      "locked": true
+    },
+    "42ec2367-0be8-4c1b-b456-052f49e6f934": {
+      "identifier": {
+        "key": "42ec2367-0be8-4c1b-b456-052f49e6f934",
+        "namespace": ""
+      },
+      "name": "Video",
+      "type": "webPage",
+      "url": "http://localhost:5000/video",
+      "modified": 1769385337696,
+      "location": "928ddf60-748a-41e7-8491-6e82dd8dde7d",
+      "created": 1769383033071,
+      "persisted": 1769385337696
+    },
+    "7fd82c19-c2c5-4552-a9e5-d546896118ca": {
+      "identifier": {
+        "key": "7fd82c19-c2c5-4552-a9e5-d546896118ca",
+        "namespace": ""
+      },
+      "name": "Battery Level",
+      "type": "gauge",
+      "composition": [{ "namespace": "rover", "key": "battery" }],
+      "configuration": {
+        "gaugeController": {
+          "gaugeType": "dial-filled",
+          "isDisplayMinMax": true,
+          "isDisplayCurVal": true,
+          "isDisplayUnits": true,
+          "isUseTelemetryLimits": true,
+          "limitLow": 10,
+          "limitHigh": 90,
+          "max": 100,
+          "min": 0,
+          "precision": 2
+        }
+      },
+      "modified": 1769383076799,
+      "location": "928ddf60-748a-41e7-8491-6e82dd8dde7d",
+      "created": 1769383063202,
+      "persisted": 1769383076800
+    },
+    "ebfb7cf8-c96d-43cf-a0f3-d62e7cefb865": {
+      "identifier": {
+        "key": "ebfb7cf8-c96d-43cf-a0f3-d62e7cefb865",
+        "namespace": ""
+      },
+      "name": "Signal Strength",
+      "type": "telemetry.plot.overlay",
+      "composition": [{ "namespace": "rover", "key": "signal" }],
+      "configuration": {
+        "series": [{ "identifier": { "namespace": "rover", "key": "signal" } }]
+      },
+      "modified": 1769383104490,
+      "location": "928ddf60-748a-41e7-8491-6e82dd8dde7d",
+      "created": 1769383096723,
+      "persisted": 1769383104490
+    }
+  },
+  "rootId": "928ddf60-748a-41e7-8491-6e82dd8dde7d"
+}
